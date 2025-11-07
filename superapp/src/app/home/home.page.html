@@ -1,0 +1,15 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      SuperApp
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-item *ngFor="let app of miniApps" (click)="openMiniApp(app.url)">
+      <ion-label>{{ app.name }}</ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

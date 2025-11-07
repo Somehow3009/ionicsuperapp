@@ -1,0 +1,7 @@
+{
+  "name": "miniapp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
